@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <title>Barbearia Chaves - Agendamento</title>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Barbearia <span>Chaves</span></h1>
+        <p>Excelência em cada corte</p>
+    </header>
+
+
+
+    <form id="form-barbearia" action="/agendar" method="POST">
+    
+    <div class="input-group">
+        <label>Nome do Cliente</label>
+        <input type="text" name="cliente" placeholder="Digite o nome completo" required>
+    </div>
+
+    <div class="input-group">
+        <label>Serviço</label>
+            <select name="servico"> 
+                      <option value="corte">Corte Clássico</option>
+                     <option value="barba">Barba Terapia</option>
+                       <option value="combo">Combo Premium (Corte + Barba)</option>
+             </select>
+    </div>
+
+
+
+
+    <div class="row">
+           <div class="input-group">
+            <label>Data</label>
+            <input type="date" name="data" required>
+           </div>
+
+
+
+
+               <div class="input-group">
+                 <label>Horário</label>
+                  <input type="time" name="hora" required>
+        </div>
+    </div>  
+
+
+
+
+    <button type="submit" class="btn-agendar">Confirmar Agendamento</button>
+
+</form> 
+
+
+</div>
+
+</body>
+</html>
